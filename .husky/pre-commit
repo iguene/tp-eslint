@@ -1,6 +1,4 @@
-@'
 #!/bin/sh
 . "$(dirname "$0")/_/husky.sh"
 
 npx eslint .
-'@ | Set-Content -NoNewline -Encoding utf8 .husky/pre-commit
